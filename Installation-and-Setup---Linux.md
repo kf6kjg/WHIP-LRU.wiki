@@ -3,7 +3,7 @@ Please install the following dependencies:
 * [Mono 5+](http://www.mono-project.com/download/#download-lin)
 * LMDB
 
-    $ sudo apt install liblmdb0
+        $ sudo apt install liblmdb0
 
 # Installation
 Either compile from sources or get a precompiled ZIP from releases.
